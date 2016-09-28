@@ -16,3 +16,8 @@
 - [안재현](https://Iiru.github.io)
 
 # 관련 링크
+- https://gist.github.com/Snack-X/898dc132ffcc0b618558e723b290cf3b 데레스테 채보 API
+- http://devbible.tistory.com/364 [Android] adb로 이벤트 날리기(핸드폰 건드리지 않고 터치)
+- https://github.com/kbz/SSTrain/wiki/Beatmap%20Format 데레스테 채보 API 제작자가 보내준 링크
+- https://github.com/zeromq/jeromq ZeroMQ 안드로이드 사이드
+- http://zeromq.org/bindings:python ZeroMQ 파이썬 사이드
